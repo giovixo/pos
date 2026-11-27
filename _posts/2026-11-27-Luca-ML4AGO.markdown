@@ -1,0 +1,13 @@
+---
+layout: post
+title: Machine learning techniques in adjustable hard X-ray optics
+date: 2026-11-27
+categories: blog
+---
+
+
+A gamma-ray lens, called a Laue lens, uses crystals to focus gamma-rays onto a common spot. Recently, actuated crystals have been proposed to realize, for the first time, an adjustable gamma-ray optics. When the lens has only a few crystals, we can check each crystal's response individually, by comparing their diffracted energy from their nominal energy, then use a micro-actuator to compensate and adjust the crystal's angle. For a future lens with thousands of crystals, aligning them one by one would be very time-consuming and might not even be feasible.
+
+In this Pills of science we explore and compare two machine learning algorithms applied to a small prototype of adjustable Laue lens to allow the lens alignment: Random Forest Regressor and Partial Least Squares Regression.
+
+[PDF della presentazione](https://docs.google.com/presentation/d/1iLgddpoqxAxiPbFZvkm7J6venef4fJgu/edit?usp=drive_link&ouid=110016601232766217281&rtpof=true&sd=true)
